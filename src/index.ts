@@ -138,11 +138,11 @@ addConnectionOpts(
     }
 
     const config: PlasmaVariables = {
-      maxBasePlasmaInMomentum: parseInt(opts.maxBasePlasma, 10),
-      fusedPlasmaTarget: parseInt(opts.fusedTarget, 10),
-      powPlasmaTarget: parseInt(opts.powTarget, 10),
-      maxPriceChangePercent: parseInt(opts.maxPriceChange, 10),
-      priceChangeDenominator: parseInt(opts.priceDenominator, 10),
+      MaxBasePlasmaInMomentum: parseInt(opts.maxBasePlasma, 10),
+      FusedPlasmaTarget: parseInt(opts.fusedTarget, 10),
+      PowPlasmaTarget: parseInt(opts.powTarget, 10),
+      MaxPriceChangePercent: parseInt(opts.maxPriceChange, 10),
+      PriceChangeDenominator: parseInt(opts.priceDenominator, 10),
     };
 
     const wallets = deriveWallets(opts.mnemonic, parseInt(opts.senderIndex, 10), 0);

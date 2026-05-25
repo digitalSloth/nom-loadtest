@@ -24,7 +24,7 @@ CLI="npx tsx $SCRIPT_DIR/src/index.ts"
 NODE_URL="${NODE_URL:-ws://localhost:35998}"
 NETWORK_ID="${NETWORK_ID:-69}"
 RATE="${RATE:-20}"
-DURATION="${DURATION:-120}"
+DURATION="${DURATION:-60}"
 
 # Default test mnemonic (same one used by the ZRC-321 CLI demos)
 # Replace this with your own mnemonic for your devnet

@@ -20,13 +20,21 @@ set -euo pipefail
 #   SENDER_INDEX              — HD index for sender wallet (default: 0)
 #
 # Examples:
-#   MNEMONIC="word1 word2 ..." MAX_BASE_PLASMA=200 FUSED_TARGET=1000 POW_TARGET=500 MAX_PRICE_CHANGE=10 PRICE_DENOMINATOR=100 ./run-plasma-set.sh
+#   MNEMONIC="word1 word2 ..." ./run-plasma-set.sh
 #
-# To reset to defaults (example values — check your network):
-#   MNEMONIC="..." MAX_BASE_PLASMA=200 FUSED_TARGET=10000 POW_TARGET=100 MAX_PRICE_CHANGE=1 PRICE_DENOMINATOR=100 ./run-plasma-set.sh
+# To reset to go-zenon defaults (200 tx/block):
+#   MNEMONIC="..." MAX_BASE_PLASMA=4200000 FUSED_TARGET=1050000 POW_TARGET=1050000 MAX_PRICE_CHANGE=10 PRICE_DENOMINATOR=20 ./run-plasma-set.sh
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 CLI="npx tsx $SCRIPT_DIR/src/index.ts"
+
+MNEMONIC="${MNEMONIC:-abstract affair idle position alien fluid board ordinary exist afraid chapter wood wood guide sun walnut crew perfect place firm poverty model side million}"
+
+MAX_BASE_PLASMA=8400000
+FUSED_TARGET=2100000
+POW_TARGET=2100000
+MAX_PRICE_CHANGE=10
+PRICE_DENOMINATOR=20
 
 # Defaults
 NODE_URL="${NODE_URL:-ws://localhost:35998}"
