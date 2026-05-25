@@ -23,15 +23,15 @@ CLI="npx tsx $SCRIPT_DIR/src/index.ts"
 # Defaults
 NODE_URL="${NODE_URL:-ws://localhost:35998}"
 NETWORK_ID="${NETWORK_ID:-69}"
-RATE="${RATE:-10}"
-DURATION="${DURATION:-60}"
+RATE="${RATE:-20}"
+DURATION="${DURATION:-120}"
 
 # Default test mnemonic (same one used by the ZRC-321 CLI demos)
 # Replace this with your own mnemonic for your devnet
 MNEMONIC="${MNEMONIC:-abstract affair idle position alien fluid board ordinary exist afraid chapter wood wood guide sun walnut crew perfect place firm poverty model side million}"
 
 # Build the command
-CMD="$CLI --node $NODE_URL --network-id $NETWORK_ID --mnemonic \"$MNEMONIC\" --rate $RATE"
+CMD="$CLI loadtest --node $NODE_URL --network-id $NETWORK_ID --mnemonic \"$MNEMONIC\" --rate $RATE"
 
 if [ -n "${TOTAL:-}" ]; then
   CMD="$CMD --total $TOTAL"
